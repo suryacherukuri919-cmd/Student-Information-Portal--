@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Information Portal</title>
+  <style>
+    /* Basic Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f9;
+      color: #333;
+      text-align: center;
+    }
+
+    /* Header & Navbar */
+    header {
+      background-color: #1a237e;
+      color: white;
+      padding: 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ffca28;
+    }
+
+    /* Banner */
+    .banner {
+      background-color: #283593;
+      color: white;
+      padding: 40px 20px;
+    }
+
+    .banner h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    /* Sections */
+    section {
+      padding: 35px 20px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #1a237e;
+    }
+
+    /* Info Cards */
+    .card-box {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      width: 260px;
+      padding: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: left;
+    }
+
+    .card h3 {
+      color: #1a237e;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      margin-bottom: 6px;
+      font-size: 14px;
+    }
+
+    /* Simple Form */
+    form {
+      max-width: 400px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    input, select, button {
+      padding: 10px;
+      font-size: 15px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    button {
+      background-color: #1a237e;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background-color: #0d145a;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #1a237e;
+      color: white;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h1>ABC College Portal</h1>
+    <br>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#students">Students</a>
+      <a href="#register">Register</a>
+    </nav>
+  </header>
+
+  <!-- Home Banner -->
+  <div id="home" class="banner">
+    <h1>Student Information Portal</h1>
+    <p>View Student Profiles, Attendance &amp; Academic Details</p>
+  </div>
+
+  <!-- Student Details Section -->
+  <section id="students">
+    <h2>Student Profiles</h2>
+    <div class="card-box">
+      <div class="card">
+        <h3>Rahul Sharma</h3>
+        <p><strong>Roll No:</strong> 23CS101</p>
+        <p><strong>Branch:</strong> CSE (3rd Year)</p>
+        <p><strong>Attendance:</strong> 88%</p>
+        <p><strong>CGPA:</strong> 8.6</p>
+      </div>
+
+      <div class="card">
+        <h3>Priya Reddy</h3>
+        <p><strong>Roll No:</strong> 23EC105</p>
+        <p><strong>Branch:</strong> ECE (3rd Year)</p>
+        <p><strong>Attendance:</strong> 92%</p>
+        <p><strong>CGPA:</strong> 9.1</p>
+      </div>
+
+      <div class="card">
+        <h3>Kiran Kumar</h3>
+        <p><strong>Roll No:</strong> 23AI112</p>
+        <p><strong>Branch:</strong> AI &amp; ML (3rd Year)</p>
+        <p><strong>Attendance:</strong> 85%</p>
+        <p><strong>CGPA:</strong> 8.4</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Registration / Update Form -->
+  <section id="register">
+    <h2>Add Student Details</h2>
+    <form>
+      <input type="text" placeholder="Enter Student Name" required>
+      <input type="text" placeholder="Enter Roll Number" required>
+      <select required>
+        <option value="">Select Branch</option>
+        <option value="CSE">CSE</option>
+        <option value="ECE">ECE</option>
+        <option value="AI">AI &amp; ML</option>
+      </select>
+      <input type="email" placeholder="Enter Email ID" required>
+      <button type="submit">Submit Details</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>ABC Engineering College | Email: admin@abccollege.edu.in</p>
+  </footer>
+
+</body>
+</html>
